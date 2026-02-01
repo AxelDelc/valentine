@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffc0cb 0%, #ff69b4 50%, #ff1493 100%);
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    padding: 60px 40px;
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+}
+
+.emoji {
+    font-size: 80px;
+    margin-bottom: 30px;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.first-image {
+    width: 200px;
+    margin-bottom: 20px;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.first-gif {
+    width: 470px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #ff1493;
+    margin-bottom: 50px;
+    font-weight: bold;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    min-height: 120px;
+    position: relative;
+}
+
+button {
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 20px 40px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+#yesBtn {
+    background: linear-gradient(135deg, #ff1493, #ff69b4);
+    color: white;
+    transform-origin: center;
+}
+
+#yesBtn:hover {
+    box-shadow: 0 6px 20px rgba(255, 20, 147, 0.4);
+    transform: translateY(-2px);
+}
+
+#noBtn {
+    background: #9ca3af;
+    color: white;
+    position: relative;
+}
+
+.hint {
+    margin-top: 40px;
+    color: #9ca3af;
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+/* Page de succès */
+.success-page {
+    display: none;
+    text-align: center;
+}
+
+.success-page.active {
+    display: block;
+    animation: bounceIn 0.6s ease;
+}
+
+@keyframes bounceIn {
+    0% {
+        transform: scale(0.3);
+        opacity: 0;
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    70% {
+        transform: scale(0.9);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.success-page .emoji {
+    font-size: 100px;
+}
+
+.success-page h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.success-page p {
+    font-size: 1.5em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.success-page .hearts {
+    font-size: 60px;
+    margin-top: 30px;
+}
+
+/* Confettis */
+.confetti {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background: #ff1493;
+    position: absolute;
+    animation: confetti-fall linear forwards;
+}
+
+@keyframes confetti-fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8em;
+    }
+
+    .buttons-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 1em;
+    }
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veux-tu être ma Valentine ?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div id="questionPage">
+            <img src="img/kawai-kabe-removebg-preview.png" alt="Kawaii kabe" class="first-image">
+            <h1>Bebou Juliette, veux-tu être ma Valentine ?</h1>
+            <div class="buttons-container">
+                <button id="yesBtn" onclick="handleYes()">Oui ❤️</button>
+                <button id="noBtn" onmouseenter="handleNoHover()" ontouchstart="handleNoHover()">Non 💔</button>
+            </div>
+            <p class="hint"></p>
+        </div>
+
+        <div id="successPage" class="success-page">
+            <h1>OLALALALA</h1>
+            <p>JESUS LA SAINTE MARIE MERE</p>
+            <p>Je savais que tu dirai oui beboubakayalotte des îles taihlandaises 🥰💝❤️</p>
+            <img src="img/mimi-approved.jpg" alt="Kawaii Cat" class="first-gif">
+        </div>
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+    <script src="script.js"></script>
+</body>
+
+</html>
